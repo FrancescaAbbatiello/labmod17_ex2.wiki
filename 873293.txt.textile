@@ -4,61 +4,92 @@ Per realizzare le varie componenti del letto ho costruito in base alle immagini 
 
 **Primo componente, asse del letto**
 Per il primo elemento creo una box di 200x10x4 cm.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/1.png!
+
 Lo converto in Editable Poly, seleziono tutti i bordi (Edges) ed aumento il Crease (da Edit Edges) a 1, poi applico il Turbsmooth.
 Aggiungo due loop con Shift+R lungo il lato maggiore, seleziono la faccia (Polygon) e la estrudo con il comando Extrude portandola in avanti.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/2.png!
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/3.png!
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/4.png!
 
 **Secondo componente, piede del letto**
 Creo anche in questo caso una box di 80x4x4 cm. Anche in questo caso lo converto in Editable Poly. Nuovamente con Shift + R creo un loop ad un’altezza di 5 cm.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/6.png!
 
 Seleziono due dei vertici inferiori con Vertex e con il comando Move li sposto verso l’interno ottenendo la forma desiderata e infine applico il Turbosmooth.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/7.png!
 
 **Terzo componente, asse del letto**
 Per quest’elemento creo un rettangolo di4x10 cm. Creo sulla faccia minore delle circonferenze selezionando dalla finestra Shapes, Object Type il comando Circle e seleziono le circonferenze create e le converto in Editable Spline.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/8.png!
+
 Nella finestra Geometry seleziono Attach andando a selezionare la circonferenza creata. Seleziono il componente e lo converto in Editable Poly.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/9.png!
+
 Con il comando Border seleziono le circonferenze create e le estrudo con il comando Extrude.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/10.png!
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/11.png!
+
 Nella finestra Edit Borders seleziono Cap per chiudere i fori. Infine estrudo la faccia per ottenere il parallelepipedo con Extrude. 
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/12.png!
 
 Per gli altri componenti ho utilizzato gli stessi comandi con misure e proporzioni differenti in base ai diversi elementi.
 
 **Corpo della vite**
 Creo un'elica con il comando Helix all’interno di Object Type e la converto in Editable Poly.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/13.png!
+
 Con il comando Extrude seleziono le facce ed estrudo l’elemento verso l’alto in base all’immagine di riferimento.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/14.png! 
+
 Con il comando Edges seleziono i bordi della spaziatura creata precedentemente applico il comando Bridge per unirle.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/15.png! 
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/16.png!
+
 Seleziono la spirale "più interna" della figura con il comando Border, e deseleziono le facce create precedentemente con Bridge. Seleziono nuovamente Bridge in modo da ottenere la spirale priva di spazi vuoti.  
 Seleziono Element ed il comando Flip. Utilizzo Polygon e Step Mode. Vado a deselezionare con Alt gli ultimi 2 tasselli e i primi due.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/17.png!
+
 Seleziono il comando Bevel, nella finestra apparsa regolo i parametri in base alla forma della filettatura della mia vite. Seleziono il bordo superiore ed inferiore allineando i loro vertici rispettivamente sull'asse z con il comando Allign e poi Make planar z. Aggiungo due loop circolari di supporto sopra e sotto l'elica, aumentando il Crease di entrambi a 1.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/18.png!
 
 **Testa della vite**
 Seleziono Cylinder e creo un poligono con 6 lati, seleziono e converto in Editable Poly.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/19.png!
+
 Seleziono la faccia con Polygon e con il comando Inset mi sposto verso l’interno generando una faccia più piccola.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/20.png!
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/21.png!
+
 Seleziono la faccia creata e con il comando Extrude la estrudo verso il basso.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/22.png!
+
 Con Edges seleziono i bordi e aumento il Crease a 1.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/23.png!
+
 Infine applico il Turbosmooth con Interaction 2.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/24.png!
 
 **Parte terminale della vite**
 Per creare la punta della vite genero uno stesso esagono e lo converto in Editable Poly. Seleziono i bordi con Edge e con Scale e Move li modello in base alla forma desiderata.
+
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/25.png!
 !https://github.com/FrancescaAbbatiello/labmod17_ex2/blob/master/img/tutorial/26.png!
